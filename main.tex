@@ -1,0 +1,1543 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[total={6.15in,9.00in},top=0.95in,footskip=28pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs}
+\usepackage{tikz}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{
+  pdftitle={Stable fractional Lawson cones that do not minimize perimeter},
+  pdfauthor={Peiwei Wu and Qian Peng},
+  pdfsubject={Finite variations of stationary axial cones in dimensions seven and eight},
+  pdfkeywords={fractional perimeter, Lawson cones, nonlocal minimal surfaces, stability, Hardy inequality}
+}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\A}{\mathcal A}
+\newcommand{\B}{\mathcal B}
+\newcommand{\D}{\mathcal D}
+\newcommand{\K}{\mathcal K}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\dd}{\,d}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\doi}[2]{\href{https://doi.org/#1}{#2}}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{2}
+\setlength{\emergencystretch}{1.2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+
+\title{Stable fractional Lawson cones\\that do not minimize perimeter}
+\author{Peiwei Wu \and Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}}
+\date{December 28, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+For every \(0<s<1\), the stationary Lawson cone with a one-dimensional
+factor fails to minimize the fractional \(s\)-perimeter in ambient
+dimensions seven and eight. In dimension seven this gives a counterexample
+to the conjecture of D\'avila, del Pino and Wei that all their
+seven-dimensional Lawson cones minimize perimeter for small \(s\).
+We close the region between the sheets over a disk and taper the
+displacement outside it. Integration over the common scale of two radii
+isolates the gain from removing a vertical interval. We prove a strict
+perimeter decrease by interval bounds uniform over ranges of orders.
+A smooth compact deformation away from the vertex can achieve a
+strict decrease. The comparison holds throughout the strictly stable
+range and at the unique stability threshold in dimension seven, which
+we locate in
+\((0.176,0.178)\). We also give a quantitative separation of minimizers
+from cylinders over these cones.
+
+\smallskip
+\noindent\emph{2020 Mathematics Subject Classification.}
+Primary 49Q05. Secondary 35R11, 53A10.
+
+\noindent\emph{Keywords.} Fractional perimeter, Lawson cones, nonlocal minimal surfaces, stability, Hardy~inequality.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Can a strictly stable fractional Lawson cone lower its perimeter by a
+finite deformation? Consider the two graphs
+\[
+ t=\pm\alpha |x|,\qquad (x,t)\in\R^{n-1}\times\R .
+\]
+We call the splitting \((n-1,1)\) \emph{axial}. For the ordinary
+perimeter the upper graph has mean curvature, up to
+orientation and normalization,
+\((n-2)\alpha/(|x|\sqrt{1+\alpha^2})\). For \(n\ge3\) no positive
+slope gives a stationary cone. For the fractional perimeter the other
+sheet contributes to the curvature at every point. D\'avila, del Pino
+and Wei~\cite{note,dpw} found a unique stationary slope for each order
+and proved stability for small orders in dimension seven.
+
+Their 2013 note singles out the one-dimensional factor just after
+Theorem~1. Theorem~2 covers all splittings in dimension seven for
+sufficiently small positive orders. Immediately afterwards they
+write~\cite[p.~3]{note}, ``It is natural to conjecture that the above
+cones for \(N=7\) are minimizers of perimeter.'' We disprove this
+universal assertion for the splitting \((6,1)\), denoted by \(C_6^1(s)\)
+in that note. The same comparison works for \((7,1)\) in dimension
+eight. In both dimensions it works for every order.
+
+\subsection{Perimeter and main results}
+
+Write \(m=n-1\), \(r=|x|\), \(\omega_j=|B_1^j|\) and
+\(\sigma_{j-1}=|S^{j-1}|=j\omega_j\). We work with \(0<s<1\) and
+sets modulo null sets. In ambient dimension \(d\) we use the convention
+of~\cite{crs}
+\[
+ P_s(G;B)=\frac12
+ \iint_{(\R^d\times\R^d)\setminus(B^c\times B^c)}
+ \frac{|\chi_G(X)-\chi_G(Y)|}{|X-Y|^{d+s}}\dd X\dd Y .
+\]
+A \emph{local minimizer in \(B\)} has \(P_s(G;B')<\infty\) for every
+ball \(B'\Subset B\) and satisfies
+\[
+ P_s(G;B')\le P_s(F;B')\qquad
+ \text{for every measurable }F\text{ with }F\triangle G\Subset B'.
+\]
+For a compact change we write \(\Delta P_s(F,G)\) for new minus old
+perimeter in any ball containing the change in its interior, whenever
+the two perimeters are finite. The difference is independent of the ball
+by cancellation of the unchanged interactions.
+
+We take the phase
+\[
+ E_\alpha=\{(x,t): |t|<\alpha r\},\qquad
+ b=\frac{\alpha^2}{1+\alpha^2},\qquad
+ b_n(s)=\frac{\alpha_n(s)^2}{1+\alpha_n(s)^2},
+\]
+where \(\alpha_n(s)\) is the stationary slope. Stationarity and
+stability refer to smooth compact variations away from the vertex.
+Strict stability means that half the second variation dominates a
+positive multiple of the squared norm with weight \(|X|^{-1-s}\)
+on the cone.
+
+\begin{theorem}[Finite comparison]\label{thm:comparison}
+Let \(n=7\) or \(8\), \(0<s<1\), and \(\alpha=\alpha_n(s)\).
+Put \(k=n-2\), \(L=n-s\), and define
+\begin{equation}\label{eq:profile}
+ \begin{aligned}
+ d(r)&=\min\{r,r^{1-k}\}\quad(r>0),\quad d(0)=0,
+ &\chi_R(r)&=\min\{1,(2-r/R)_+\},\\
+ E_R&=\{(x,t): |t|<\alpha(r-\chi_R(r)d(r))\}.
+ \end{aligned}
+\end{equation}
+Then, with \(Q=\alpha^2\sigma_{m-1}^2/(100L(1-s))\),
+\begin{equation}\label{eq:gain}
+ \lim_{R\to\infty}\Delta P_s(E_R,E_\alpha)
+ \le -\frac{4\alpha^2\sigma_{m-1}^2}{200L}
+             \int_0^1\left(\frac{q}{1-q}\right)^s\dd q
+ \le -Q .
+\end{equation}
+The radius in~\eqref{eq:radius} gives a decrease of at least \(Q/2\).
+A smooth compactly supported ambient isotopy fixing a neighborhood of
+the vertex can achieve a decrease of at least \(Q/4\).
+Both conclusions hold for the complementary phase.
+\end{theorem}
+
+\begin{theorem}[Axial stability]\label{thm:stability}
+In dimension seven there is a unique order \(\sigma\in(0.176,0.178)\)
+at which the sharp Hardy coefficient vanishes. The stationary axial
+cone is strictly stable for \(s<\sigma\), stable at \(\sigma\), and
+unstable for \(s>\sigma\). For every \(0<s<1\) the axial cone is
+strictly stable if \(n\ge8\) and unstable if \(3\le n\le6\).
+\end{theorem}
+
+\begin{corollary}[Separation from cylinders]\label{cor:cylinder}
+Let \(n,\ell\) be integers with \(3\le n\le8\) and \(\ell\ge0\). Fix \(0<s<1\).
+Let \(F\) be any rigid motion of \(E_{\alpha_n(s)}\times\R^\ell\)
+or its complement. There is an \(\varepsilon=\varepsilon(n,\ell,s)>0\)
+such that, for any ball \(B\) centered on the image of
+\(\{0\}\times\R^\ell\), every local minimizer \(G\) in \(B\) satisfies
+\[
+ |(G\triangle F)\cap B|\ge\varepsilon |B|.
+\]
+For \(n=7,8\) an explicit choice is given in~\eqref{eq:epsilon}.
+In particular these cylinders cannot occur as tangent cones or
+blow-downs of perimeter minimizers, including minimizing subgraphs.
+\end{corollary}
+
+For example, take \(n=7\) and \(s=1/8\). Every nonzero compact smooth
+normal speed off the vertex has positive second variation. Yet the
+compact change~\eqref{eq:profile} saves at least
+\(\alpha^2|S^5|^2/(200(7-s)(1-s))\). At the threshold \(\sigma\)
+the sharp lower bound for the second variation drops to zero and
+the finite decrease is still strict.
+
+\subsection{Related results and the role of the splitting}
+
+Gui, Qian, Wei and Zhao~\cite[Theorem~1]{gqwz} state a stability
+classification for all Lawson splittings, including the qualitative
+conclusions of Theorem~\ref{thm:stability}. Our calculation for the
+axial family uses their replacement of the normal correlation by the
+position correlation and their pairing of consecutive coefficients.
+We derive the identities, prove the estimates we need and enclose the
+axial transition. The finite comparison is independent of this
+stability calculation. The announcement for critical cones
+in~\cite[Remark~1.1(2)]{gqwz} cannot extend to \((6,1)\).
+
+The link of type \((6,1)\) consists of two copies of \(S^5\).
+The link of type \((4,3)\) is a scaled product \(S^3\times S^2\)
+and is connected. It is the latter splitting that appears in the numerical
+discussion of a stability threshold in~\cite[Remark~11.2]{dpw}.
+For \((4,3)\), Palatucci~\cite[Theorem~1.1]{pal} gives a minimality
+result for small orders, and Gui, Qian, Wei and Zhao
+\cite[Propositions~4.1 and~4.2]{graphs} treat the full stability
+interval. In dimension eight the comparisons of Novaga and Paolini
+\cite[Theorem~1.1]{np} near \(s=1\) and del Pino and Wei
+\cite[Theorem~1.1]{pw} for all orders concern the balanced type \((4,4)\). These results are compatible with
+Theorem~\ref{thm:comparison}. Near \(s=1\) in dimension seven,
+nonminimality also follows from the general flatness theorem of
+Caffarelli and Valdinoci~\cite[Theorem~2]{cv}.
+
+The argument below uses the fact that the vertical sections are
+intervals. Splittings such as \((5,2)\) and \((4,3)\) would require a
+comparison for disks and balls. We leave open minimization in the
+axial family for \(n\ge9\). Excluding these particular links does
+not determine the least dimension of a singular minimizing cone or
+classify the blow-downs of arbitrary entire minimizing graphs.
+
+\subsection{How the comparison works}
+
+The change in~\eqref{eq:profile} empties the vertical sections over a
+unit disk. Outside the disk the relative displacement is \(r^{-k}\)
+until the cutoff. For a pair of radii \(r,qr\), integration in \(r\)
+then has a natural division at \(r=1/q\), where the smaller interval
+reappears. The part below this value contributes a term of fixed sign
+which survives the cancellation of the first variation. Keeping this
+term is essential in the stable range.
+
+Section~\ref{sec:angle} locates the stationary slope.
+Sections~\ref{sec:change}--\ref{sec:compact} prove
+Theorem~\ref{thm:comparison}. The first order interval
+\(0<s\le1/32\) in dimension seven suffices for the conjecture.
+Section~\ref{sec:glue} proves the separation estimate given a compact
+decrease. Sections~\ref{sec:hardy}--\ref{sec:critical} establish
+Theorem~\ref{thm:stability} and supply the remaining decreases in
+dimensions three through six. The companion program \texttt{verify.py}
+checks finite inequalities in the proofs. We specify the enclosures
+where they are used.
+
+\section{The stationary angle}\label{sec:angle}
+
+We need a two-sided enclosure of the slope over an entire interval
+of orders. We first show that the stationary angle moves in one
+direction. This will reduce the enclosures to tests at the endpoints.
+
+\subsection{The curvature equation}
+Put
+\[
+ p=\frac{n+s}{2},\qquad \beta=\frac{n-2-s}{2},\qquad
+ \lambda=\frac{n-2}{2}.
+\]
+Take \(X=(\sqrt{1-b}\,e_1,\sqrt b)\) on the upper link. A uniform
+point on the link has the form
+\((\sqrt{1-b}\,\theta,v\sqrt b)\), with \(\theta\) uniform on
+\(S^{m-1}\) and \(v\) an independent fair sign. Set \(u=\theta_1\).
+The position and outer normal correlations with the reference point
+are, respectively,
+\[
+ Z=(1-b)u+bv,\qquad T=bu+(1-b)v.
+\]
+All link averages use probability measure. Define
+\[
+ \A(z)=\int_{\R}\frac{\dd t}{[2(\cosh t-z)]^p},\qquad
+ \B(z)=\int_{\R}\frac{\cosh(\beta t)\dd t}{[2(\cosh t-z)]^p}.
+\]
+
+Stationarity is equivalent to \(\E[(v-u)\B(Z)]=0\). To see this,
+apply the divergence theorem to \((Y-X)|Y-X|^{-n-s}\) in the two
+phases, excluding a ball of radius \(\epsilon\) about \(X\) and
+cutting off at radius \(R\). The divergence is
+\(-s|Y-X|^{-n-s}\). The difference of the two inner spherical fluxes
+is \(O(\epsilon^{1-s})\) by tangency, and the outer fluxes are
+\(O(R^{-s})\). The outer normal
+\(\nu_Y=(-\sqrt b\,\theta,v\sqrt{1-b})\) is perpendicular to \(Y\)
+and has dot product \(\sqrt{b(1-b)}(v-u)\) with \(X\).
+In the surface integral the radial factor is
+\[
+ \int_0^\infty\frac{\rho^{n-2}\dd\rho}{(1+\rho^2-2\rho Z)^p}
+ =\int_\R\frac{e^{\beta t}\dd t}{[2(\cosh t-Z)]^p}=\B(Z).
+\]
+Rotations, reflection and scaling give the equation at every regular
+point of the cone.
+
+Set \(z=b+(1-b)u\), \(\mu_j=\E z^j\), \(D_j=\E[(1-u)z^j]\).
+The two signs of \(v\), after reflection of \(u\), select the odd
+coefficients of \(\B\). Normalizing the first one to \(c_1=1\) gives
+\begin{equation}\label{eq:stationary}
+ G(s,b)=\sum_{\substack{j\ge1\\j\ \mathrm{odd}}}c_jD_j=0,
+ \qquad
+ \frac{c_{j+2}}{c_j}=\frac{(j+n-1)(j+1+s)}{(j+1)(j+2)} .
+\end{equation}
+Indeed the coefficient of degree \(j\) in \(\B\), by expanding the
+radial integral and using the beta integral, is
+\[
+ [z^j]\B(z)=
+ \frac{2^{j-1}\Gamma((n-1+j)/2)\Gamma((1+s+j)/2)}
+ {j!\,\Gamma(p)} .
+\]
+The density of \(u\) is proportional to \((1-u^2)^{\lambda-1}\).
+Locally uniformly in \(0<b<1\), the contribution of \(z<0\) to
+\(\E[(1-u)|z|^j]\) decays exponentially. At \(u=1\) the extra factor
+\(1-u\) gives \(O(j^{-\lambda-1})\), by comparison with a beta
+integral. Since \(c_j=O(j^{\lambda+(s-1)/2})\), the sum is absolutely
+convergent, locally uniformly for \(0\le s<1\). Differentiation in
+\(b\) brings a factor \(j(1-u)\) and reduces the power of \(z\) by
+one. Differentiation in \(s\) costs at most \(O(\log(2+j))\).
+Both differentiated series converge locally uniformly in the interior.
+
+\subsection{A single crossing and monotonicity}\label{sec:crossing}
+
+For odd \(j\), \(D_j\) increases strictly with \(b\), is negative
+at zero and positive at \(1/2\). The sign of \(G\) near zero follows
+by monotone convergence applied to the differences from any fixed
+positive \(b\). Thus there is a unique root in \((0,1/2)\), also for
+the auxiliary series at \(s=0\).
+
+Under the probability measure with weight \(1-u\), the density \(f\)
+of \(z\) is proportional to
+\[
+ (1-z)^\lambda(e+z)^{\lambda-1}\mathbf1_{(-e,1)}(z),
+ \qquad e=1-2b .
+\]
+For \(0<z<e\),
+\[
+ \frac{d}{dz}\log\frac{f(z)}{f(-z)}
+ =-\frac{2\lambda}{1-z^2}+\frac{2(\lambda-1)e}{e^2-z^2}.
+\]
+For \(\lambda\le1\) this is negative. For \(\lambda>1\), after
+clearing positive denominators the numerator is affine in \(z^2\)
+with positive slope \(2(\lambda-(\lambda-1)e)\). The logarithm
+starts at zero. For \(e<z<1\) only \(f(z)\) contributes. At a root
+of~\eqref{eq:stationary} both signs of \(f(z)-f(-z)\) must occur.
+There is consequently one crossing \(z_0\) from negative to positive,
+possibly at \(e\). For \(\lambda>1\) this also gives \(2\lambda b<1\),
+since otherwise the derivative would start nonnegative.
+
+For every odd \(j\),
+\[
+ D_{j+2}-z_0^2D_j=
+ \int_0^1 z^j(z^2-z_0^2)(f(z)-f(-z))\dd z>0 .
+\]
+Hence the odd moments change sign once from negative to positive,
+allowing a zero term. Both signs occur by~\eqref{eq:stationary}.
+The recurrence shows that \(\partial_s\log c_j\) increases strictly
+with odd \(j\). Subtracting its value at the change of sign in the
+sum for \(G_s\) gives \(G_s>0\) at the root. Since \(G_b>0\),
+\[
+ b_n'(s)=-G_s(s,b_n(s))/G_b(s,b_n(s))<0 .
+\]
+Continuity at zero follows from local uniform convergence and
+uniqueness. Only the series is extended to order zero.
+
+\subsection{Enclosing the root in dimensions seven and eight}\label{sec:bounds}
+
+Integration of the derivative of \((1-u^2)^\lambda z^j\) gives
+\begin{equation}\label{eq:moments}
+ \begin{aligned}
+ \mu_0&=1,\qquad \mu_1=b,\qquad D_j=(\mu_j-\mu_{j+1})/(1-b),\\
+ (n-2+j)\mu_{j+1}&=(n-2+2j)b\mu_j+j(1-2b)\mu_{j-1}.
+ \end{aligned}
+\end{equation}
+All recurrence multipliers for the \(\mu_j\) are nonnegative. The
+routine \texttt{interval\_ap} uses 152 fractional bits and sums
+through the odd index \(N-2\), with \(N=4097\).
+
+Write \(d_0=2(1-b)\). Under the weight \(1-u\), \((1-z)/d_0\)
+has beta parameters \((\lambda+1,\lambda)\). Set
+\[
+ a_j=\frac{\mathrm B(j+1,\lambda+1)}
+ {d_0^{\lambda+1}\mathrm B(\lambda+1,\lambda)},\qquad t_j=c_ja_j .
+\]
+The contribution to \(D_j\) from \(z>0\) is between
+\[
+ a_j\left(1-\frac{(\lambda-1)(\lambda+1)}{d_0(j+\lambda+2)}\right)
+ \quad\text{and}\quad a_j .
+\]
+Indeed \(1-(\lambda-1)x\le(1-x)^{\lambda-1}\le1\) for
+\(x=(1-z)/d_0\) in these dimensions. The magnitude of the negative
+part is bounded by \(e^j\). The positive comparison sequence satisfies
+\begin{equation}\label{eq:angletail}
+ \begin{aligned}
+ \frac{t_{j+2}}{t_j}&=\frac{(j+n-1)(j+1+s)}
+ {(j+\lambda+2)(j+\lambda+3)},\\
+ \frac{N-3}{1-s}t_N&\le\sum_{\substack{j\ge N\\ j\ \mathrm{odd}}}t_j
+ \le\frac{N+3}{1-s}t_N .
+ \end{aligned}
+\end{equation}
+For the last two inequalities compare
+\(((j+a)t_j-(j+2+a)t_{j+2})/(1-s)\) with \(t_j\), using
+\(a=-3,3\), respectively. The sign of the difference is the sign of
+\[
+ (j+a-1+s)(j+\lambda+2)(j+\lambda+3)
+ -(j+a+2)(j+n-1)(j+1+s).
+\]
+This is affine in \(j\). The program checks the sign at \(N\) and
+that of the slope for each order used. The terminal term tends to
+zero since \(t_j=O(j^{(s-3)/2})\). For the lower estimate use the
+parenthetical correction to \(a_j\) at \(N\) throughout the tail.
+Subtract a geometric upper bound for the negative part, using the
+first ratio \(e^2c_{N+2}/c_N<1\), since the ratios decrease.
+The beta normalizers are \(3\pi/256\) and \(1/60\), respectively.
+Alternating series bounds in Machin's formula
+\(\pi=16\arctan(1/5)-4\arctan(1/239)\) give
+\(3141592<10^6\pi<3141593\).
+
+For each endpoint \(i/128\) needed in Section~\ref{sec:sign}, the
+tables \texttt{B7} and \texttt{B8} supply trial centers for \(10^6 b\).
+The appropriate sign of~\eqref{eq:stationary} is checked at the
+center plus or minus \(40\) before a bound is used. In particular
+\(10^6 b_7(s)<79073\) and \(10^6 b_8(s)<67418\) by the upper tests at zero.
+On an interval ending at \(1\) we use the lower bound zero, without
+evaluating the series at \(1\).
+
+
+\section{A finite change of the two sheets}\label{sec:change}
+
+We now restrict to \(n=7,8\). The two boundary heights over a
+horizontal point determine a single interval. Integrating the kernel
+over two such intervals separates the effect of moving nearby points
+on one sheet from the interaction between the sheets. We retain both
+contributions until the integration over scale is complete.
+
+\subsection{Vertical sections}
+
+For two horizontal points \(x,y\) at distance \(\rho>0\) let
+\[
+ K_\rho(w)=(\rho^2+w^2)^{-p},\qquad F_\rho''=K_\rho,\qquad
+ F_\rho(0)=F_\rho'(0)=0,\qquad c_\rho=\int_\R K_\rho(w)\dd w .
+\]
+The interaction between centered intervals of half-lengths \(A,B\)
+is \(2(F_\rho(A+B)-F_\rho(A-B))\), by two integrations. Expanding
+the absolute difference of their indicators, with the factor \(1/2\)
+in \(P_s\), gives the contribution
+\[
+ (A+B)c_\rho+2F_\rho(A-B)-2F_\rho(A+B).
+\]
+Write \(\D_F(z,w)=F(w)-F(z)-F'(z)(w-z)\). For the stationary
+half-lengths \(A=\alpha|x|\), \(B=\alpha|y|\), change them to
+\(A',B'\) as in~\eqref{eq:profile}. Then
+\begin{equation}\label{eq:remainders}
+ \Delta P_s(E_R,E_\alpha)=2\iint_{\R^m\times\R^m}
+ \big[\D_{F_\rho}(A-B,A'-B')-\D_{F_\rho}(A+B,A'+B')\big]\dd x\dd y .
+\end{equation}
+
+To justify the linear subtraction, first impose \(\rho>\epsilon\).
+Apart from the symmetric factor, the coefficient of \(A'-A\)
+after integration in \(y\) is
+\[
+ \int_{|x-y|>\epsilon}
+ \left(c_\rho-2\int_{A-B}^{A+B}K_\rho(w)\dd w\right)\dd y .
+\]
+This is the curvature integral at \((x,A)\) with a horizontal cutoff.
+Central reflection cancels the tangent half-space for either this
+cutoff or the usual ball cutoff. For \(r=|x|>0\) and
+\(\rho<c_\alpha r\), the deviation of the upper sheet from the
+tangent plane is \(O_\alpha(\rho^2/r)\), so its radial contribution
+is bounded by \(C r^{-1}\rho^{-s}\dd\rho\). The opposite sheet is
+separated vertically from \((x,A)\) by at least \(c_\alpha r\) in
+this region. After subtracting the half-space, the near integral
+converges absolutely. Including the far part gives a bound \(C r^{-s}\)
+by scaling. Thus the two cutoffs have the same limit, zero by
+stationarity, and the bound is integrable against the compact change
+even at the vertex.
+
+Both sets have locally finite classical perimeter. The local
+bounded-variation translation estimate, integrated against the kernel,
+gives finite fractional perimeter in bounded balls. In a ball containing
+the change the two truncated perimeters converge by monotone convergence.
+Pairs with neither point in the ball cancel in their difference.
+We give absolute bounds for the two remainders in
+Section~\ref{sec:compact}.
+
+\subsection{Integrating out the common scale}\label{sec:scale}
+
+We compute the limit of the right side of~\eqref{eq:remainders}
+using the untruncated half-length \(\alpha(r-d(r))\). This procedure
+takes a limit of differences for compact perturbations and never
+subtracts infinite global perimeters. Order the radii as \(r,qr\)
+with \(0<q<1\), and let \(u\) be the dot product of the horizontal
+directions. On dividing each argument by \(\alpha r\), a remainder
+acquires the factor \(\alpha^2r^{2-n-s}\) and its new primitive \(F\)
+satisfies
+\[
+ F''(w)=(1+q^2-2qu+\alpha^2w^2)^{-p}.
+\]
+The radial Jacobian is \(r^{2m-1}q^{m-1}\), leaving weight
+\(r^{L-1}\dd r\) at fixed \(q\). Define
+\[
+ \begin{gathered}
+ U=1-q,\qquad V=1+q,\qquad C=1-q^k,\qquad
+ h=\frac Lk-1=\frac{2-s}{k},\\
+ J_h(t)=\frac{t^{-h}-1}{h},\qquad D=\frac{q^k-q^L}{h}>0 .
+ \end{gathered}
+\]
+The initial difference and sum of half-lengths become \(U\) and
+\(V\), respectively, with \(U<C<V\). Figure~\ref{fig:pair} shows how they move.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=2.25cm,y=.89cm,font=\small]
+  \draw[->,thin] (-.10,0)--(2.47,0) node[right] {\(r\)};
+  \draw[->,thin] (0,-2.16)--(0,2.24) node[above] {height divided by \(\alpha\)};
+  \foreach \d in {-1,1} {
+    \draw[densely dashed] (0,0)--(2.08,{\d*2.08});
+    \draw[thick,domain=1:2.08,samples=65]
+       plot (\x,{\d*(\x-1/(\x*\x*\x*\x))});
+  }
+  \draw[thin] (1,.095)--(1,-.095) node[below left] {\(1\)};
+  \node at (.66,0) [above,inner sep=1pt] {\scriptsize empty};
+  \node at (1.73,0) [above] {\scriptsize retained};
+\end{tikzpicture}
+\hspace{2em}
+\begin{tikzpicture}[x=4.35cm,y=2.04cm,font=\small]
+  \draw[->,thin] (-.035,0)--(1.17,0) node[right] {\(t\)};
+  \draw[->,thin] (0,0)--(0,1.86) node[above] {\(w\)};
+  \draw[dotted] (0,.92224)--(1,.92224)--(1,0);
+  \draw[thick] (0,.4) node[left] {\(U\)}--(1,.92224)--(0,1.6)
+     node[left] {\(V\)};
+  \fill (1,.92224) circle (1.1pt) node[right] {\(C\)};
+  \node at (.31,1.59) {\scriptsize sum};
+  \node at (.31,.35) {\scriptsize difference};
+  \node[below] at (0,0) {\(0\)};
+  \node[below] at (1,0) {\(1\)};
+\end{tikzpicture}
+\caption{The change before truncation for \(n=7\). Left, the dashed
+rays are the original sheets and the solid curves bound the remaining
+intervals. Right, for \(q=3/5\) and \(r\ge1/q\), the normalized sum
+and difference move linearly in \(t=(qr)^{-k}\). They meet at \(C\)
+when the smaller interval disappears.}
+\label{fig:pair}
+\end{figure}
+
+Multiply the integral in \(r\) by \(Lq^L\). The part \(r<1/q\) now
+has unit mass. Here the smaller interval is empty and the final
+arguments agree at \((1-r^{-k})_+\). Their common mean is
+\[
+ Lq^L\int_1^{1/q}(1-r^{-k})r^{L-1}\dd r
+ =1-q^L-\frac{L}{L-k}(q^k-q^L)=C-D .
+\]
+The two final values of \(F\) cancel. The initial values and linear
+terms leave
+\[
+ F(V)-F(U)+(U-C+D)F'(U)-(V-C+D)F'(V)
+ =\int_U^V(C-D-w)F''(w)\dd w .
+\]
+
+On \(r>1/q\) set \(t=(qr)^{-k}\). The measure becomes
+\((1+h)t^{-2-h}\dd t\) on \((0,1)\). Each argument \(x_0=U,V\)
+moves to \(x_0+t(C-x_0)\). Integrating the Taylor remainder gives
+\[
+ (C-x_0)^2\int_0^1 [J_h(v)-(1-v)]
+ F''(x_0+v(C-x_0))\dd v ,
+\]
+since \((1+h)\int_v^1(t-v)t^{-2-h}\dd t=J_h(v)-(1-v)\).
+Here \(h<1\) ensures integrability. Subtracting the \(V\) term
+from the \(U\) term, the parts with \(1-v\) cancel the integral of
+\((C-w)F''(w)\) over \([U,V]\). The normalized scale integral is
+therefore
+\begin{equation}\label{eq:scale}
+ \begin{aligned}
+ &(C-U)^2\int_0^1 J_h(t) F''(U+t(C-U))\dd t\\
+ &\quad -(V-C)^2\int_0^1 J_h(t) F''(V-t(V-C))\dd t
+       -D\int_U^V F''(w)\dd w .
+ \end{aligned}
+\end{equation}
+For fixed distinct horizontal points \(F'\) is continuous. The last
+term is \(-D[F'(V)-F'(U)]\), the offset \(-D\) times the difference
+of the two derivative values. Since \(F''>0\), this contribution
+from emptying the smaller interval is strictly negative for every
+pair of directions.
+
+\subsection{Angular integration}
+
+Set \(c=1+s/2\) and \(W=1+\alpha^2 X^2\), where \(X\) is now a
+scalar height variable. Define
+\begin{equation}\label{eq:kernel}
+ \begin{aligned}
+ \K(q,W)&=U^{2+s}\E_u F''(UX)
+       =W^{-c}D_*^{-\lambda}\HH(4q/D_*),\\
+ D_*&=4q+U^2W,\qquad
+ \HH(y)={}_2F_1(\lambda,\lambda-c;2\lambda;y).
+ \end{aligned}
+\end{equation}
+Indeed \((1+u)/2\) has beta parameters \((\lambda,\lambda)\).
+Factoring \(D_*\) out of the integral first gives
+\(D_*^{-p}{}_2F_1(p,\lambda;2\lambda;4q/D_*)\) for the expectation.
+Euler's transformation gives~\eqref{eq:kernel}, since \(p=\lambda+c\).
+The original integral shows that \(\K\) is decreasing and convex
+in \(W\). At fixed \(q,W\) with \(W\ge1\) it decreases with \(s\)
+by the positive series in~\eqref{eq:kernel}.
+
+Abbreviate \(K(X)=\K(q,1+\alpha^2X^2)\), and put
+\[
+ A=\sum_{j=0}^{k-2}q^j,\qquad B=1+q^{k-1},\qquad
+ d_*=\frac{k(1-q^{2-s})}{(2-s)U}.
+\]
+We have \(C/U=1+qA\), \(C-U=qUA\), \(V-C=qB\) and
+\(D=q^k U d_*\). Thus the three terms in~\eqref{eq:scale}, after
+angular averaging and division by \(q^2 U^{-s}\), give \(P-M-N\)
+with
+\begin{equation}\label{eq:three}
+ \begin{aligned}
+ P(q)&=A^2\int_0^1 J_h(t)K(1+qAt)\dd t,\\
+ M(q)&=\frac{B^2}{U^2}\int_0^1 J_h(t)
+                 K\big(1+qA+(qB/U)(1-t)\big)\dd t,\\
+ N(q)&=\frac{2q^{k-1}d_*}{U}\int_0^1
+                 K\big(1+(2q/U)(1-t)\big)\dd t .
+ \end{aligned}
+\end{equation}
+The factor \(q^{m-1-L}=q^{s-2}\) from the Jacobian and the scale
+normalization combines with \(q^2\). Restoring both orders of the radii
+and the factor two in~\eqref{eq:remainders}, we obtain the limit
+\begin{equation}\label{eq:limit}
+ \frac{4\alpha^2\sigma_{m-1}^2}{L}
+ \int_0^1(q/U)^s\,[P(q)-M(q)-N(q)]\dd q .
+\end{equation}
+
+For fixed \(s,\alpha>0\) all three functions in~\eqref{eq:three}
+are bounded at \(q=0\). Near \(q=1\) we have
+\(K(X)\le C_{n,s,\alpha}(1+X)^{-2-s}\) for \(X\ge0\) by
+\eqref{eq:kernel} and boundedness of \(\HH\) at \(1\).
+On \(t\ge1/2\), \(J_h(t)=O(1-t)\). Substituting \(y=(1-t)/U\)
+bounds the relevant integrals in \(M,N\) by multiples of the
+integrals of \(y(1+y)^{-2-s}\) and \((1+y)^{-2-s}\), respectively.
+On \(t<1/2\) use the decay of \(K\) and \(h<1\).
+The weight \((q/U)^s\) is integrable for every \(s<1\).
+
+
+\section{The sign of the finite comparison}\label{sec:sign}
+
+Two difficulties arise in estimating~\eqref{eq:limit}. The terms
+\(M,N\) contain inverse powers of \(U=1-q\), and the weight
+\((q/U)^s\) concentrates near \(q=1\) as \(s\uparrow1\).
+For any fixed \(0<\delta<1\),
+\[
+ (1-s)\int_{1-\delta}^1(1-q)^{-s}\dd q=\delta^{1-s}\longrightarrow1 .
+\]
+We rescale the height variable on the last radial cell and control
+the order dependence by estimating integrals over all right intervals.
+
+\begin{lemma}\label{lem:sign}
+For \(n=7,8\), \(0<s<1\) and \(\alpha=\alpha_n(s)\),
+\begin{equation}\label{eq:reserve}
+ \int_0^1 (q/U)^s\left[P(q)-M(q)-N(q)+\frac1{200}\right]\dd q<0 .
+\end{equation}
+\end{lemma}
+
+\noindent
+We give the proof in three steps. Fix an order interval
+\([s_0,s_1]=[i/128,j/128]\) and a radial cell \(l\le q\le r\).
+We construct a constant upper bound for the bracket in
+\eqref{eq:reserve} on their product. Endpoints \(0,1\) serve only
+to bound the factors that extend there. All arithmetic uses rational
+operations or integer rounding outwards, with unit \(2^{-64}\)
+unless otherwise specified. Lower quotients use the floor and upper
+quotients the ceiling, also for signed numerators. A power with
+nonnegative dyadic exponent is enclosed by successive integer square
+roots and products in the corresponding direction.
+
+\subsection{A uniform kernel enclosure}
+
+Use Section~\ref{sec:bounds} and monotonicity to enclose
+\(\alpha^2=b/(1-b)\). In~\eqref{eq:kernel} take \(s_0\) for the
+upper bound and \(s_1\) for the lower bound at fixed \(W\).
+The function \(J_h(t)=\int_t^1 x^{-1-h}\dd x\) increases with \(h\).
+Round the endpoints of its exponent interval outwards to multiples of
+\(1/4096\). Also
+\[
+ d_*=k\int_0^1(q+(1-q)v)^{1-s}\dd v
+\]
+increases with both \(q\) and \(s\).
+
+At fixed \(W\), \(D_*=4q+(1-q)^2 W\) is convex in \(q\).
+Its maximum is at an endpoint. The smaller endpoint value of its
+tangent at \(l\) is a lower bound, checked to be positive whenever
+used. The argument \(4q/D_*\) increases with \(q\). We bound the
+two occurrences of \(D_*\) in~\eqref{eq:kernel} separately.
+
+For the series \(\HH(y)=\sum_{a\ge0} f_a y^a\), \(f_0=1\) and
+\[
+ \frac{f_{a+1}}{f_a}
+ =\frac{(a+\lambda)(a+\lambda-c)}{(a+1)(a+2\lambda)} .
+\]
+The ratio increases with \(\lambda\) and decreases with \(c\).
+Comparison with \((\lambda,c)=(3,1)\) gives
+\[
+ 0\le f_a\le\frac{60(a+1)}{(a+3)(a+4)(a+5)}
+ \le\frac{60}{(a+1)^2}.
+\]
+At \(y_m=1-(m/128)^2\), \(0\le m\le128\), truncate before
+\(T=\min(16384,\lceil18\cdot128^2/m^2\rceil)\), taking \(T=16384\)
+at \(m=0\). The tail is between zero and \(60y_m^T/T\) by integral
+comparison. Horner evaluation gives a lower value and derivative of
+the partial sum and an upper value including this tail. On each
+interval between adjacent nodes, the tangent to the partial sum at the
+left endpoint gives a lower bound. Convexity gives an upper bound by
+the chord joining the two upper values. At \(y=1\) only the value
+is needed.
+
+For \(W=2^e w\), \(1\le w<2\), enclose \(w\) by consecutive
+multiples of \(1/2048\). Multiply the bounds on the appropriate
+reciprocal powers by \(2^{-ec}\). For \(e\ge64\) the lower bound
+zero suffices. The power \(D_*^{-\lambda}\) needs only integer
+powers and, in dimension seven, one square root. This completes the
+bounds used in \texttt{kernel}.
+
+\subsection{Height integration and the diagonal cell}
+
+Use the 16 intervals with endpoints \(1-(z/16)^3\),
+\(z=16,\ldots,0\). Compute their first three weighted moments by
+subtraction of the primitives
+\begin{equation}\label{eq:height}
+ \int_0^x t^a J_h(t)\dd t
+ =\frac1h\left(\frac{x^{a+1-h}}{a+1-h}
+              -\frac{x^{a+1}}{a+1}\right),\qquad a=0,1,2 .
+\end{equation}
+The powers with integer exponents here are exact at the working
+precision. The other powers are enclosed as above.
+
+\paragraph{Upper bound for \(P\).}
+Use the largest prefactor \(A^2\), the smallest squared slope and a
+lower bound \(a\) on \(qA\) in the argument. The kernel is convex
+as a function of \((1+at)^2\). On a panel \([t_0,t_1]\) the right
+endpoint weight of its secant is
+\[
+ \frac{2(t-t_0)+a(t^2-t_0^2)}
+      {(t_1-t_0)(2+a(t_0+t_1))}.
+\]
+Integrate the two nonnegative weights against the upper \(J_h\)
+using~\eqref{eq:height}. For the left weight subtract the lower
+bound on the integrated right weight from the upper bound on the
+mass. If \(a=0\), one constant kernel bound suffices.
+
+\paragraph{Lower bounds for \(M,N\) when \(r<1\).}
+Minimize the positive prefactors in~\eqref{eq:three} at \(l,s_0\).
+Increase the slope and the coefficients in \(X=c_0+c_1(1-t)\) to
+their upper bounds. First replace \(J_h\) by its lower envelope for
+\(M\), using unit density for \(N\). With this fixed density on a
+panel, Jensen's inequality bounds the integral below by the mass
+times the kernel evaluated at the mean of \(X^2\), as a function of
+the squared argument. In computing
+\[
+ \overline{X^2}=c_0^2+2c_0c_1\overline{(1-t)}
+                       +c_1^2\overline{(1-t)^2}
+\]
+we round upwards, since the kernel decreases. Taking the smaller
+density before applying Jensen's inequality avoids any assumption
+about monotonicity of the normalized moments.
+
+\paragraph{The cell \(r=1\).}
+Bound \(P\) by the left endpoint kernel on each height panel and
+\(A\le k-1\). For \(M,N\) put \(y=(1-t)/U\).
+The bounds \(J_h(1-Uy)\ge Uy\), \(1+qA\le k\) and \(qB\le2\)
+give
+\begin{equation}\label{eq:diagonal}
+ \begin{aligned}
+ M&\ge B^2\int_0^{1/U}yK(k+2y)\dd y,\\
+ N&\ge 2q^{k-1}d_*\int_0^{1/U}K(1+2y)\dd y .
+ \end{aligned}
+\end{equation}
+The Jacobian and the factor from \(J_h\) absorb both inverse powers
+of \(U\) in \(M\). Integrate only complete panels of length \(1/32\)
+up to \(\min(64,1/(1-l))\). On each use a lower kernel bound at
+the right endpoint, integrating \(y\) or \(1\) exactly. These are the
+comparisons in \texttt{qbound} and \texttt{close\_q}.
+
+\subsection{From finitely many inequalities to all orders}\label{sec:right}
+
+The rows below give ranges and step sizes for \(s\) in units of
+\(1/128\). For example, the first row in dimension seven divides
+\([0,1/8]\) into four intervals of length \(1/32\). The parameter
+\(G\) determines the radial grid.
+\begin{center}
+\begin{tabular}{@{}rrr@{\qquad\qquad}rrr@{}}
+\toprule
+\multicolumn{3}{c}{Dimension seven}&\multicolumn{3}{c}{Dimension eight}\\
+\cmidrule(r){1-3}\cmidrule(l){4-6}
+Range & Step & \(G\) & Range & Step & \(G\)\\
+\midrule
+\(0\)--\(16\)&4&256&\(0\)--\(4\)&1&1280\\
+\(16\)--\(48\)&8&256&\(4\)--\(12\)&2&1152\\
+\(48\)--\(112\)&16&256&\(12\)--\(24\)&3&896\\
+\(112\)--\(128\)&16&256&\(24\)--\(40\)&4&640\\
+&&&\(40\)--\(64\)&8&448\\
+&&&\(64\)--\(112\)&12&384\\
+&&&\(112\)--\(128\)&16&384\\
+\bottomrule
+\end{tabular}
+\end{center}
+Use the points \(U=0\) and
+\(U=2^{-64}\lceil2^{64}(z/G)^2\rceil\) for \(z_0\le z\le G\),
+with integer \(z\). Take \(z_0=4\) if the row starts below \(40\)
+and \(z_0=G/16\) otherwise.
+
+Let \(f\) be the piecewise constant upper bound for the bracket
+in~\eqref{eq:reserve} on a given order interval. Use the measure
+\[
+ \dd\pi=(1-s_0)(q/U)^{s_0}\dd q .
+\]
+On a cell \([l,r]\) its mass is bounded below and above by
+\(l^{s_0}\) and \(r^{s_0}\), respectively, times
+\((1-l)^{1-s_0}-(1-r)^{1-s_0}\), with \(0^0=1\).
+For positive \(f\) use the upper mass, and for negative \(f\) the
+lower mass. Starting at \(1\), add these upper bounds from right to
+left. The routine \texttt{perimeter\_slab} verifies strict negativity
+after every addition and a total below \(-1/50\). The table gives
+upper bounds over all order intervals, with \(a<1\) ranging over
+grid points in the last column.
+\begin{center}
+\begin{tabular}{@{}crrrr@{}}
+\toprule
+\(n\)&Order intervals&Radial cells&\(\int_0^1 f\dd\pi\)&
+ \(\max_a\int_a^1 f\dd\pi\)\\
+\midrule
+7&13&3,229&\(-0.105173336\)&\(-0.000895373\)\\
+8&24&18,892&\(-0.021195447\)&\(-0.000038453\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Within each cell \(\int_a^1 f\dd\pi\) is monotone in \(a\), since
+\(f\) is constant there. It vanishes at \(1\) and is strictly negative
+for every \(a<1\). For \(s>s_0\) the multiplier
+\(w(q)=(q/U)^{s-s_0}\) is increasing. Each nonempty superlevel set
+is a right interval. Consequently
+\[
+ (1-s_0)\int_0^1(q/U)^s f(q)\dd q
+ =\int_0^\infty\left(\int_{\{w>t\}} f\dd\pi\right)\dd t<0 .
+\]
+Absolute integrability holds for each \(s<1\), including on the last
+order interval. For \(s=s_0\) use the full sum. This proves
+Lemma~\ref{lem:sign}.\qed
+
+Finally \(q^s\ge q\) gives
+\(\int_0^1(q/U)^s\dd q\ge1/((1-s)(2-s))\).
+Together with~\eqref{eq:limit} and~\eqref{eq:reserve} this gives
+\eqref{eq:gain} once the passage to the untruncated profile is justified.
+
+
+\section{Compact support and smooth deformations}\label{sec:compact}
+
+We finish the proof of Theorem~\ref{thm:comparison} by bounding the
+effect of the cutoff. Both remainders in~\eqref{eq:remainders} are
+absolutely integrable on bounded horizontal regions, uniformly for
+\(R\ge2\). For the difference of the half-lengths use the uniform
+Lipschitz bound on the change and \(F_\rho''\le\rho^{-n-s}\).
+For the sum, \(0\le w'\le w\) and
+\[
+ \D_{F_\rho}(w,w')=\int_{w'}^w(z-w')K_\rho(z)\dd z
+ \le\int_0^\infty z K_\rho(z)\dd z
+ =\frac{\rho^{2-n-s}}{n+s-2}.
+\]
+In both cases the radial majorant in \(m\) horizontal dimensions is a
+multiple of \(\rho^{-s}\dd\rho\), even if both final intervals are empty.
+
+\subsection{An explicit radius}
+
+Put
+\[
+ C_{\rm tail}=4\alpha^2\sigma_{m-1}^2
+ \left[2^{2k}\left(\frac{(k+2)^2}{1-s}+(2/\alpha)^{n+s}\right)
+ +8\cdot 2^{n+s}\right].
+\]
+We claim that the absolute difference between~\eqref{eq:remainders}
+and~\eqref{eq:limit} is at most \(C_{\rm tail}/R\). Order the points
+so \(|y|\le |x|=r\). Only \(r\ge R\) can contribute. Use
+\(f=d\) or \(f=\chi_R d\), writing \(f_x=f(|x|)\). The outer
+half-length after the change is at least \(\alpha r/2\).
+The respective remainders are bounded by
+\[
+ \frac{\alpha^2}{2}(f_x-f_y)^2\rho^{-n-s},\qquad
+ \frac{\alpha^2}{2}(f_x+f_y)^2
+       \min\{\rho^{-n-s},(\alpha r/2)^{-n-s}\}.
+\]
+
+For \(\rho<r/2\) both radii lie in \([r/2,r]\). Differentiating on
+this interval, using \(1/R\le2/t\) wherever the cutoff at radius
+\(t\) varies, gives
+\[
+ |f_x-f_y|\le 2^k(k+2)r^{-k}\rho,\qquad
+ f_x+f_y\le 2^k r^{1-k}.
+\]
+Integration first in \(y\) and then in \(x\) bounds the contribution
+for one profile and one order, before the factor two, by
+\[
+ \frac{\alpha^2\sigma_{m-1}^2}{2}\,2^{2k}
+ \left(\frac{(k+2)^2}{1-s}+(2/\alpha)^{n+s}\right)
+ \int_R^\infty r^{L-2k-1}\dd r .
+\]
+The last integral equals \(R^{L-2k}/(2k-L)\le1/R\).
+For \(\rho\ge r/2\), the sum of the two squared changes is
+\(2(f_x^2+f_y^2)\). Here
+\[
+ \int_{\R^m} d(|y|)^2\dd y
+ =\sigma_{m-1}\left(\frac1{m+2}+\frac1{2k-m-2}\right)
+ \le\sigma_{m-1},\qquad r^m d(r)^2\le1 .
+\]
+Thus the inner integral of \(f_x^2+f_y^2\) over \(|y|\le r\) is
+at most \((1+1/m)\sigma_{m-1}\). Using
+\(\rho^{-n-s}\le 2^{n+s}r^{-n-s}\) leaves
+\(\int_R^\infty r^{-2-s}\dd r\le1/R\).
+The stated constant allows for both profiles, both orders and the
+factor two in~\eqref{eq:remainders}. These bounds justify absolute
+integration for the untruncated profile and the limit in~\eqref{eq:gain}.
+
+It follows that
+\begin{equation}\label{eq:radius}
+ R=\max\{2,2C_{\rm tail}/Q\}
+\end{equation}
+gives \(\Delta P_s(E_R,E_\alpha)\le-Q/2\). The change is compactly
+contained in \(B_{3R}\), since \(\alpha<1\). Complementation
+preserves the integrand of \(P_s\).
+
+\subsection{Keeping the sheets disjoint}
+
+The set \(E_R\) itself has an empty central region. To realize a
+decrease by an isotopy, multiply \(\chi_R d\) by \(1-\epsilon\) and
+by a smooth radial cutoff vanishing on \([0,\epsilon]\) and equal to
+one above \(2\epsilon\), with derivative bounded by \(C/\epsilon\).
+Since \(d(r)=r\) near zero, the resulting changes are uniformly
+Lipschitz. The final half-length is positive at every \(r>0\).
+The bounded-region estimates and the uniform tail bound give convergence
+of~\eqref{eq:remainders} to the compact comparison as
+\(\epsilon\downarrow0\).
+
+Fix \(\epsilon\) small and mollify the displacement in the radial
+variable with a nonnegative smooth mollifier of sufficiently small
+support. The change remains supported in an annulus. Uniform
+convergence preserves strict separation on that annulus, and the
+same domination gives convergence of the energy. Thus we may keep
+a decrease of at least \(Q/4\). Linear interpolation of the
+half-lengths keeps the two sheets a positive distance apart on the
+changed annulus for the entire interpolation. Extend their opposite
+vertical velocities smoothly to disjoint tubes about the moving
+graphs, using cutoffs and setting the field equal to zero elsewhere.
+The flow of this compactly supported time-dependent field realizes
+the desired isotopy and proves Theorem~\ref{thm:comparison}.\qed
+
+\section{Quantitative separation from cylinders}\label{sec:glue}
+
+The cylinder principle of Caffarelli, Roquejoffre and Savin
+\cite[Theorem~10.1]{crs} relates a minimizer to its product with a
+line. For Corollary~\ref{cor:cylinder} we need a lower bound on a
+volume fraction. We obtain one directly from a compact decrease.
+
+Suppose a conical set \(E\subset\R^n\) of locally finite classical
+perimeter has a competitor \(E'\) with
+\(E'\triangle E\Subset B_b\) and \(\Delta P_s(E',E)\le-\gamma<0\).
+Only in this section \(b\) denotes a support radius. In
+Theorem~\ref{thm:comparison} take \(b=3R\) and \(\gamma=Q/2\).
+
+\subsection{Extending the comparison to extra dimensions}
+
+For \(\ell>0\) put \(D=n+\ell\), \(F=E\times\R^\ell\) and
+\[
+ c_j=\int_{\R^j}(1+|v|^2)^{-(D+s)/2}\dd v,\qquad j=n,\ell .
+\]
+Let \(F'\) have slice \(E'\) over \(z\in B_H^\ell\) and slice \(E\)
+elsewhere. Then
+\begin{equation}\label{eq:cylinder}
+ \Delta P_s(F',F)\le -c_\ell\omega_\ell H^\ell\gamma
+    +c_n|E'\triangle E|H^{\ell-s}P_s^{(\ell)}(B_1^\ell) ,
+\end{equation}
+where the last perimeter is the whole-space fractional perimeter in
+dimension \(\ell\).
+
+Indeed, for an ordered pair of slices \(z,z'\), first use the phase
+of slice \(z\) at both base points \(x,y\). Integration in \(z'-z\)
+gives \(c_\ell |x-y|^{-n-s}\), yielding the first term. Only mixed
+pairs of slices contribute an error. Its numerator is bounded by
+\(\chi_{E'\triangle E}(y)\). Integration in \(x\) then gives
+\(c_n|z-z'|^{-\ell-s}\). The two orders cancel the half factor,
+and scaling gives the second term. The same bounds with absolute
+values justify the subtraction, using finiteness of the base
+perimeters on a ball containing the change. The ball perimeter in
+\eqref{eq:cylinder} is finite by the translation estimate.
+
+Choose
+\[
+ H=\max\left\{1,
+ \left(\frac{2c_n\omega_n b^n P_s^{(\ell)}(B_1^\ell)}
+             {c_\ell\omega_\ell\gamma}\right)^{1/s}\right\}.
+\]
+Then \(F'\triangle F\Subset B_{b_*}\) and
+\(\Delta P_s(F',F)\le-\gamma_*\), with
+\(b_*=b+H\) and \(\gamma_*=c_\ell\omega_\ell H^\ell\gamma/2\).
+When \(\ell=0\) use \(D=n\), \(F=E\), \(F'=E'\), \(b_*=b\) and
+\(\gamma_*=\gamma\).
+
+\subsection{Gluing inside a ball}
+
+Put \(a=\max\{b_*,1\}\), \(S_D=\sigma_{D-1}\),
+\(V=\omega_D(2a)^D\). Let \(A_0>0\) bound the classical perimeter
+of \(F\) in \(B_{2a+1}\). For the axial cylinder the graph area
+formula allows
+\[
+ A_0=2\sqrt{1+\alpha^2}\,\omega_{D-1}(2a+1)^{D-1}.
+\]
+Define
+\[
+ \begin{gathered}
+ \eta=\min\left\{1,\left(\frac{\gamma_*(1-s)}{8S_D A_0}
+                \right)^{1/(1-s)}\right\},\qquad
+ T_0=2a+\left(\frac{16S_D V}{s\gamma_*}\right)^{1/s},\\
+ J=\frac{2S_D}{s\eta^s}
+    +S_D a^{-s}\left(\frac1{1-s}+\frac1s\right).
+ \end{gathered}
+\]
+We claim that an admissible fraction is
+\begin{equation}\label{eq:epsilon}
+ \varepsilon=\min\left\{\frac12,
+                 \frac{\gamma_*}{2J\omega_D T_0^D}\right\}.
+\end{equation}
+
+Let \(G\) be a local minimizer in \(B_{T_0}\) and put
+\(\delta=|(G\triangle F)\cap B_{T_0}|\).
+For \(a<t<2a\) keep only pairs at distance at least \(\eta\) in
+\(P_s(G;B_t)\). The omitted short-distance cost of \(F\) is bounded
+by \(S_D A_0\eta^{1-s}/(1-s)\), by integrating the local translation
+estimate. For longer distances use the triangle inequality for the
+two indicators. Inside \(B_{T_0}\) each disagreement costs at most
+\(S_D/(s\eta^s)\) per endpoint. For an endpoint outside \(B_{T_0}\)
+the distance to the other point in \(B_t\) is at least \(T_0-2a\).
+Thus
+\[
+ P_s(G;B_t)\ge P_s(F;B_t)
+ -\frac{S_D A_0\eta^{1-s}}{1-s}
+ -\frac{2S_D\delta}{s\eta^s}
+ -\frac{S_D V}{s(T_0-2a)^s}.
+\]
+
+Now put \(G_t=F'\) inside \(B_t\) and \(G_t=G\) outside.
+The extra cost relative to \(P_s(F';B_t)\) comes only from crossing
+pairs, since \(F'=F\) outside \(B_t\). An exterior endpoint beyond
+\(B_{T_0}\) costs at most another \(S_D V/(s(T_0-2a)^s)\) in total.
+For disagreements inside \(B_{T_0}\), average in \(t\) uniformly over
+\([a,2a]\). A pair at distance \(d\) crosses for a fraction at most
+\(\min(1,d/a)\). The averaged error from these pairs is bounded by
+\[
+ S_D\delta\int_0^\infty \min(1,d/a)d^{-1-s}\dd d
+ =S_D a^{-s}\left(\frac1{1-s}+\frac1s\right)\delta .
+\]
+
+In particular \(P_s(G_t;B_t)<\infty\) for almost every cut. To use
+local minimality, choose \(t<t'<T_0\). The change is supported in
+\(\overline B_t\Subset B_{t'}\), and \(P_s(G;B_{t'})<\infty\).
+The interactions counted in \(B_{t'}\) and omitted in \(B_t\)
+have both endpoints outside \(B_t\). They are identical for \(G_t\)
+and \(G\) and have finite total mass. Cancelling them gives
+\(P_s(G;B_t)\le P_s(G_t;B_t)\). Averaging and using
+\(\Delta P_s(F',F)\le-\gamma_*\) yields
+\[
+ \gamma_*\le \frac{\gamma_*}{8}
+       +2\frac{\gamma_*}{16}+J\delta=\frac{\gamma_*}{4}+J\delta .
+\]
+This implies~\eqref{eq:epsilon}. Rotation, translation, scaling and
+complementation preserve the fraction. Local \(L^1\) convergence
+to the cylinder along any sequence of rescalings would violate this
+bound on a fixed ball. For \(3\le n\le6\) apply the argument to a
+compact decrease obtained from the negative direction in
+Theorem~\ref{thm:stability}, as justified below.
+
+
+\section{The sharp stability coefficient}\label{sec:hardy}
+
+We return to arbitrary \(n\ge3\). To distinguish a finite decrease
+from instability we must control all compact normal speeds, including
+nonradial ones. We first isolate the optimal Hardy term by expanding
+a weighted square. We then adapt the paired series of
+Gui, Qian, Wei and Zhao~\cite[Section~2]{gqwz} to the axial link.
+A recurrence will give the sign estimates without numerical evaluation
+of gamma functions.
+
+\subsection{The quadratic form}
+
+Let \(\Sigma=\partial E_\alpha\setminus\{0\}\) and
+\(\Lambda=\Sigma\cap S^{n-1}\). We use the second variation formula
+of D\'avila, del Pino and Wei~\cite[Proposition~B.1]{dpw}. At stationarity,
+for \(\varphi\in C_c^\infty(\Sigma)\), half the second variation is
+\[
+ \Q(\varphi)=
+ \frac12\iint_{\Sigma^2}\frac{(\varphi(X)-\varphi(Y))^2}{|X-Y|^{n+s}}
+ -\int_\Sigma\varphi(X)^2\int_\Sigma
+ \frac{1-\nu_X\cdot\nu_Y}{|X-Y|^{n+s}} .
+\]
+Surface measures are implicit. The normal speed is supported on the
+smooth part and the inner integrals use the entire hypersurface.
+Both numerators vanish quadratically at the diagonal in a smooth
+chart. The normalization follows by differentiating the regularized
+curvature. For the kernel \(K\), motion of the evaluation point
+contributes \(2\varphi(X)\int_\Sigma\nu_X\cdot\nu_Y K(X-Y)\)
+and motion of the phase contributes
+\(-2\int_\Sigma\varphi(Y)K(X-Y)\). Transport terms proportional
+to the curvature vanish at stationarity. Symmetrizing after pairing
+the two terms gives the displayed form.
+
+Let \(w(X)=|X|^{-\beta}\), with \(\beta\) as in
+Section~\ref{sec:angle}. We have
+\begin{equation}\label{eq:hardy}
+ \begin{aligned}
+ \Q(\varphi)
+ &=|\Lambda|\Delta\int_\Sigma |X|^{-1-s}\varphi(X)^2\\
+ &\quad+\frac12\iint_{\Sigma^2}\frac{w(X)w(Y)}{|X-Y|^{n+s}}
+ \left(\frac{\varphi(X)}{w(X)}-\frac{\varphi(Y)}{w(Y)}\right)^2,\\
+ \Delta&=\E[T\B(Z)-\A(Z)] .
+ \end{aligned}
+\end{equation}
+Indeed expansion of the square leaves the integral in \(Y\) of
+\((\nu_X\cdot\nu_Y-w(Y)/w(X))|X-Y|^{-n-s}\) in principal value.
+By homogeneity and transitivity on the link we can calculate it at
+the reference point of unit norm. Write \(\rho=e^t\) for the radius
+of \(Y\) and pair \(t,-t\). The numerator becomes
+\(T\cosh(\beta t)-1\), giving the stated average. For rigor one may
+first omit pairs with
+\[
+ (\log |X|-\log |Y|)^2+|\widehat X-\widehat Y|^2<\epsilon^2,
+ \qquad \widehat X=X/|X|,\quad \widehat Y=Y/|Y|.
+\]
+This cutoff respects the pairing. The paired numerator is quadratic
+at the diagonal, so the omitted contribution tends to zero. In
+\(\Delta\) the two singular terms are always integrated together.
+
+To see sharpness take
+\(\varphi(X)=w(X)\zeta((\log|X|)/R)\) with
+\(0\ne\zeta\in C_c^\infty(\R)\).
+The weighted norm squared is \(|\Lambda|R\|\zeta\|_2^2\).
+In the square term the radial powers cancel in logarithmic coordinates.
+At separation \(t\), integration of the squared cutoff difference in
+one logarithmic variable gives at most \(t^2\|\zeta'\|_2^2/R\).
+The link average of \([2(\cosh t-Z)]^{-p}\) is
+\(O(|t|^{-2-s})\) near zero by a smooth chart, and decays exponentially
+at infinity. Hence the square term is \(O(R^{-1})\).
+The best Hardy coefficient is exactly \(|\Lambda|\Delta\).
+A negative value gives a compact smooth speed with negative second
+variation and hence a compact perimeter decrease. At zero the form is
+nonnegative and no positive Hardy coefficient is possible.
+
+\subsection{Paired moments}
+
+At stationarity \(T-Z=(1-2b)(v-u)\), so the curvature equation
+allows \(T\) to be replaced by \(Z\) in~\eqref{eq:hardy}. For the
+rest of the paper use the parameters
+\[
+ \begin{gathered}
+ A=\frac{n-2}{2},\qquad B=\frac s2,\qquad C=\frac{n+s}{4},
+ \qquad d=\frac{n-1}{2},\\
+ D=C^2-A-B-AB=\frac{(n-4)^2-2ns+s^2}{16},
+ \qquad \tau=d-A-B=\frac{1-s}{2}.
+ \end{gathered}
+\]
+For an index \(k\ge1\) set
+\[
+ \begin{aligned}
+ g_k&=\frac{(1/2)_k}{(d)_k},&
+ m_k&=\frac{\mu_{2k}}{g_k},&
+ W_k&=\frac{(C)_k^2}{k!(d)_k},\\
+ R_k&=\frac{k\Gamma(k+A)\Gamma(k+B)}{\Gamma(k+C)^2},&
+ K_k&=k(1-R_k^{-1}),&
+ X_k&=\frac{W_kR_k}{k}.
+ \end{aligned}
+\]
+Here \((x)_k\) is a rising factorial and \(g_k=\E u^{2k}\).
+Define
+\begin{equation}\label{eq:series}
+ \Phi(s,b)=-1+\sum_{k\ge1}m_k W_k(R_k-1)
+          =-1+\sum_{k\ge1}m_k X_k K_k .
+\end{equation}
+Then \(\Delta=\A(0)\Phi(s,b_n(s))\), where
+\(\A(0)=\Gamma(C)^2/(2\Gamma(2C))\). Indeed the beta integral
+in Section~\ref{sec:angle} gives
+\[
+ [z^{2k}]\A(z)=\frac{2^{2k-1}\Gamma(k+C)^2}{(2k)!\,\Gamma(2C)},
+ \qquad
+ \frac{[z^{2k-1}]\B(z)}{[z^{2k}]\A(z)}=R_k .
+\]
+The first coefficient times \(g_k/\A(0)\) is \(W_k\).
+By symmetry \(\E Z^{2k}=\mu_{2k}\).
+
+To justify the pairing, first replace \(Z\) by \(rZ\) with \(0<r<1\)
+in both kernels and in the multiplier of \(\B\). Near \(Z=1,t=0\)
+the combined numerator is bounded by a constant times
+\(1-r+1-Z+t^2\), and the denominator is comparable to its \(p\)-th
+power for \(r\) close to one. The majorant
+\(C_0(1-Z+t^2)^{1-p}\) is integrable since the density near \(1\)
+is \(O((1-Z)^{A-1})\) and \(s<1\). Away from the diagonal the
+integrand has an integrable bound, exponentially decreasing for
+large \(|t|\). Dominated convergence now gives the integral at \(r=1\).
+
+The even moments are \(O(k^{-A})\). Stirling's expansion gives
+\(g_k\asymp k^{-A}\), \(X_k=O(k^{-1-\tau})\) and
+\(R_k=1+D/k+O(k^{-2})\). Thus the paired series converges absolutely.
+It can be differentiated termwise on compact interior parameter sets.
+For \(b\) the derivative \(2kD_{2k-1}\) of \(\mu_{2k}\) retains the
+same order by the endpoint estimate in Section~\ref{sec:angle}.
+For \(s\) the differentiated summands have at most one additional
+logarithmic factor, as also follows from~\eqref{eq:derivative} below.
+
+\subsection{Coefficient and tail bounds}
+
+The order of the coefficients \(K_k\) will let us control the moving
+angle by a single sign change. More precisely,
+\begin{equation}\label{eq:gamma}
+ H_k:=\frac{Dk-AB}{k+C^2-AB}\le K_k\le D,\qquad K_{k+1}\ge K_k .
+\end{equation}
+To prove this, write
+\[
+ \rho_k=\frac{R_{k+1}}{R_k}
+ =\frac{(k+1)(k+A)(k+B)}{k(k+C)^2},
+ \qquad
+ h_k=\frac{k+1}{\rho_k}-k=\frac{k(k+C^2-AB)}{(k+A)(k+B)} .
+\]
+Since \(2C=A+B+1\), direct subtraction yields
+\[
+ h_{k+1}-\rho_k h_k=
+ \frac{(k+1)(C-A)^2(C-B)^2}{(k+1+A)(k+1+B)(k+C)^2}.
+\]
+Hence \(h_k/R_k\) increases to one. It follows that
+\(K_{k+1}-K_k=1-h_k/R_k\ge0\) and
+\(K_k\ge k(1-1/h_k)=H_k\). The limit of \(K_k\) is \(D\).
+For \(N>D\) we obtain
+\[
+ \frac{N}{N-H_N}\le R_N\le\frac{N}{N-D}.
+\]
+The positive ratios \(\rho_k\) propagate both bounds backwards to
+\(k=1\). For fixed \(k\), \(R_k\) decreases in \(s\), since
+\(\partial_s\log R_k=(\psi(k+B)-\psi(k+C))/2<0\), where
+\(\psi=\Gamma'/\Gamma\). The \(W_k\) increase with \(s\).
+
+We also have
+\[
+ \frac{X_{k+1}}{X_k}=\frac{(k+A)(k+B)}{(k+1)(k+d)},\qquad
+ kX_k-(k+1)X_{k+1}=\frac{\tau k-AB}{k+d}X_k .
+\]
+The last multiplier increases to \(\tau\) and \(kX_k\to0\).
+Putting \(\delta=(\tau N-AB)/(N+d)\) gives by summation
+\begin{equation}\label{eq:seriestail}
+ \frac{NX_N}{\tau}\le\sum_{k\ge N}X_k
+ \le \frac{NX_N}{\delta}.
+\end{equation}
+The upper bound requires \(\delta>0\). The lower one holds for every
+\(\tau>0\).
+
+\subsection{Bounds for the geometric moments}\label{sec:geometric}
+
+For \(0\le z<1\), the ratio of the density of \(b+(1-b)u\)
+to that of \(u\) is
+\begin{equation}\label{eq:density}
+ (1-b)^{-A}
+ \left(1-\frac{b}{1-b}\frac{1-z}{1+z}\right)^{A-1}.
+\end{equation}
+The reflected term uses \(-z\) on its support and is zero elsewhere.
+The density ratio after folding to \([0,1]\) is the average of these
+two terms. Assume first \(n\ge4\). Both terms are then bounded by
+\((1-b)^{-A}\). The logarithm of~\eqref{eq:density} is at least
+\(Ab-(A-1)b/(1-2b)\), which is nonnegative by \(2Ab\le1\)
+from Section~\ref{sec:crossing}. Thus
+\[
+ \frac12\le m_k\le (1-b)^{-A}\le2 ,
+\]
+the last step following from \((1-b)^A\ge1-Ab\).
+In dimensions seven and eight the respective bounds
+\(b<0.080,0.068\) improve the upper bound to \(5/4\).
+In dimension seven \(m_1=(1-b)^2+6b^2\ge6/7>17/20\).
+
+Two refinements will be useful. In dimension six \(A=2\) and
+\(b<1/4\). On \(0\le z<1-2b\) the folded density ratio equals
+\[
+ \frac{1-2b-z^2}{(1-b)^3(1-z^2)},
+\]
+which decreases. On \(1-2b<z<1\) it is at most
+\(1/(2(1-b)^2)<1\). The folded density difference therefore changes
+once from positive to negative.
+
+In dimension three \(A=1/2\). Section~\ref{sec:crossing} gives
+\(D_1=b-(1-b)/2<0\), hence \(b<1/3\).
+On \(0<z<1-2b\) both terms before averaging in~\eqref{eq:density}
+exceed one. On \(1-2b<z<1\) the folded ratio is
+\[
+ \frac12\sqrt{\frac{1+z}{1+z-2b}}
+ \le \frac12\sqrt{\frac{1-b}{1-2b}}<\frac1{\sqrt2}.
+\]
+In both dimensions the two folded densities have equal mass.
+Subtracting the value of \(z^{2k}\) at the crossing before integration
+therefore proves \(m_k\le1\).
+
+
+\section{The signs outside dimension seven}\label{sec:other}
+
+In this section take \(N=256\) and the 32 intervals
+\([l,r]=[i/32,(i+1)/32]\), \(0\le i<32\). Write \(D(l)\),
+\(W_k(r)\) and so on for evaluation at the indicated order. Values
+at \(0,1\) bound individual coefficients by continuity. We never
+evaluate the full series at \(1\). The finite comparisons below use
+\eqref{eq:gamma} backwards for \(R_k\) and the defining products
+for \(W_k\) forwards.
+
+\paragraph{Dimensions three through six.}
+The function \(D(s)\) decreases. If \(D(l)\le0\),
+\eqref{eq:gamma} gives \(\Phi\le-1\). Otherwise put \(M=1\)
+in dimensions three and six and \(M=2\) in dimensions four and five.
+Using \((x)_+=\max(x,0)\), we get
+\[
+ \Phi\le -1+M\sum_{k=1}^{N-1}W_k(r)(R_k(l)-1)_+
+          +\frac{MD(l)W_N(r)R_N(l)}{\delta(r)} .
+\]
+For the tail we first use \(K_k\le D(l)\) and then apply
+\eqref{eq:seriestail} with \(NX_N=W_NR_N\).
+The routine \texttt{outer\_dimensions} checks \(\delta(r)>0\) on
+these intervals and gives an upper bound below \(-1/4\) in all four
+dimensions. By~\eqref{eq:hardy} the cones admit compact decreases.
+This also completes the proof of Corollary~\ref{cor:cylinder}.
+
+\paragraph{Dimension eight.}
+Let \(e_k=R_k(r)-1\). For \(k<N\) a lower bound on the summand
+in~\eqref{eq:series} is
+\[
+ \tfrac12 W_k(l)(e_k)_+-\tfrac54 W_k(r)(-e_k)_+ .
+\]
+This expression is increasing in \(e_k\), so it remains a lower bound
+if a computed lower endpoint has uncertain sign. In the tail,
+\(K_k(s)\ge K_N(r)\ge H_N(r)>0\) by monotonicity in index and order.
+Using \(m_k\ge1/2\), \(R_N(s)\ge1\) and
+\(\tau\le(1-l)/2\), the lower half of~\eqref{eq:seriestail} gives
+a tail contribution of at least
+\[
+ \frac{H_N(r)W_N(l)}{1-l}.
+\]
+The routine \texttt{stable8} checks the sign conditions and gives
+\(\Phi>4/5\) on every interval. Its combined lower bound, rounded
+down, is \(0.869789\).
+
+\paragraph{Dimension nine and higher.}
+For \(n=9\) replace \(5/4\) by \(2\) in the finite lower bound.
+The routine \texttt{outer\_dimensions} checks \(R_k(r)>1\) for
+\(2\le k<N\) and \(H_N(r)>0\). Dropping the positive tail still
+gives \(\Phi>1\).
+For fixed \(s\) and \(n\ge9\),
+\[
+ \partial_n\log R_k=\tfrac12(\psi(k+A)-\psi(k+C))>0 ,
+\]
+since \(A>C\). Each factor \((j+C)^2/((j+1)(j+d))\) of \(W_k\)
+also increases in \(n\), since \(d>C\).
+At \(n=10\) the backward recurrence checks \(R_1(1)>1\).
+Thus the first term is positive for \(n\ge10\), including when
+the dimension-nine lower estimate for that term is negative.
+All later positive lower bounds transfer using \(m_k\ge1/2\).
+This proves the claimed strict stability in all higher dimensions.
+
+\section{The unique critical order in dimension seven}\label{sec:critical}
+
+Write \(\phi(s)=\Phi(s,b_7(s))\). A bracket of opposite signs
+would give existence of a zero, leaving uniqueness open. We control
+the change of angle and the change of kernel separately in
+\(\phi'=\Phi_b b_7'+\Phi_s\).
+
+\subsection{The angle contribution}
+
+At the stationary angle \(\Phi_b\) has the sign of
+\[
+ \sum_{k\ge1} c_{2k-1}D_{2k-1}K_k .
+\]
+Indeed \(\mu'_{2k}=2kD_{2k-1}\). The coefficient of degree \(2k-1\)
+in \(\B\) is \(R_k\) times that of degree \(2k\) in \(\A\), so
+the missing positive factor is \(2[z^1]\B(z)/\A(0)\).
+The sum without \(K_k\) vanishes by~\eqref{eq:stationary}.
+Subtract a constant between the values of \(K_k\) at the last
+negative and the first positive odd moment. By the single crossing
+in Section~\ref{sec:crossing} and~\eqref{eq:gamma}, every product
+in the modified sum is nonnegative. Therefore \(\Phi_b\ge0\), and
+\(b_7'<0\) gives \(\Phi_b b_7'\le0\).
+
+\subsection{Differentiation at fixed angle}
+
+Here \(D=(9-14s+s^2)/16\) is decreasing and is negative at
+\(11/16\). Put
+\[
+ Y_k=X_k/X_1,\qquad J_k=\sum_{j=0}^{k-1}(C+j)^{-1}.
+\]
+At fixed \(b\), \(2\partial_s\log W_k=J_k\). Differentiating
+\eqref{eq:series} gives
+\begin{equation}\label{eq:derivative}
+ \frac{2\Phi_s}{X_1}=
+ \sum_{k\ge1} m_k Y_k
+ \left[K_k J_k-k\big(\psi(k+C)-\psi(k+B)\big)\right].
+\end{equation}
+For \(0<x<y\) we use
+\[
+ \psi(y)-\psi(x)\ge(y-x)\left(\frac2{x+y}+\frac1{2xy}\right).
+\]
+In fact, for the convex function \(t\mapsto(x+t)^{-2}\) the
+trapezoid rule bounds the integral above by
+\(\sum_{j\ge0}(x+j)^{-2}-1/(2x^2)\).
+Thus \(\psi'(x)\ge 1/x+1/(2x^2)\). Integrate and apply
+\(\log(y/x)\ge2(y-x)/(x+y)\).
+
+Subdivide \([0,11/16]\) into 44 intervals \([l,r]\) of length
+\(1/64\). The left endpoint satisfies \(D(l)>0\) in every case.
+For \(k<N=2048\) the bracket in~\eqref{eq:derivative} is at most
+\[
+ V_k=D(l)J_k(l)-k(y-x)\left(\frac2{x+y}+\frac1{2xy}\right),
+ \quad x=k+B(r),\quad y=k+C(l).
+\]
+Here \(x<y\), and moving the two digamma arguments inward decreases
+the difference being subtracted. The ratio \(Y_{k+1}/Y_k\) is the
+ratio for \(X_k\) used in~\eqref{eq:seriestail} and increases with
+order. Starting at \(Y_1=1\), multiply a nonnegative \(V_k\) by
+\((5/4)Y_k(r)\), and a negative one by \(Y_k(l)/2\), improving this
+last multiplier to \(17/20\) for \(k=1\).
+
+For the tail put \(\delta=\delta(r)>0\). An upper bound is
+\[
+ \frac54 D(l)\frac{N Y_N(r)}{\delta}
+       \left(J_N(l)+\frac1\delta\right).
+\]
+Indeed drop the subtracted digamma difference and bound the sum of
+\(J_k(l)Y_k(r)\) by separating off \(J_N(l)\).
+Each extra increment \(1/(j+C(l))\), \(j\ge N\), multiplies a
+tail at \(j+1\) bounded by \((j+1)Y_{j+1}(r)/\delta\).
+Use \(C(l)>1\) and sum again by~\eqref{eq:seriestail}.
+The routine \texttt{derivative7} checks these upper bounds. The
+largest, rounded up, is \(-0.149480<-1/10\).
+Thus \(\phi\) is strictly decreasing up to \(11/16\).
+For \(11/16\le s<1\), \(K_k\le D<0\) gives \(\phi\le-1\).
+There can be at most one zero.
+
+\subsection{Bracketing the transition}
+
+The endpoint computations in \texttt{bracket} give the following
+outward enclosures.
+\begin{center}
+\begin{tabular}{@{}ccc@{}}
+\toprule
+\(s\)&\(10^6 b_7(s)\)&\(10^6\phi(s)\)\\
+\midrule
+\(0.176\)&\([70301,70351]\)&\([1211,1704]\)\\
+\(0.178\)&\([70196,70246]\)&\([-1645,-1150]\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the second column use~\eqref{eq:stationary}--\eqref{eq:angletail}.
+For the third use~\eqref{eq:moments} at both ends of each angle
+interval. Each even moment is convex in \(b\), being an average of
+even powers of affine functions. The larger endpoint value bounds
+it from above. For the lower bound minimize the left tangent on
+the interval, using
+\[
+ \mu'_{2k}(b)=2k(\mu_{2k-1}-\mu_{2k})/(1-b).
+\]
+The finite terms \(1\le k<N=4096\) have \(R_k-1\ge0\) at both
+orders, as checked by the recurrence.
+
+For \(k\ge N\) we use \(0.599<m_k<0.603\) uniformly on
+\(0.070\le b\le0.071\). Indeed the contribution from \(z\ge0\)
+in~\eqref{eq:density} is at least
+\[
+ \tfrac12(1-0.070)^{-5/2}
+       \left(1-\tfrac14\frac5{2k+6}\right)>0.599 .
+\]
+To see this, use \((1-x)^{3/2}\ge1-3x/2\),
+\(3b/(2(1-b))\le1/4\), \((1-z)/(1+z)\le1-z^2\), and
+\(1-g_{k+1}/g_k=5/(2k+6)\).
+The upper estimate for this part is
+\(\tfrac12(1-0.071)^{-5/2}<0.602\). On the negative side
+\(|z|\le0.86\), so the remaining contribution is at most
+\(0.86^{2k}/g_k<0.001\). The last inequality is checked at \(N\)
+and persists because the ratio of consecutive bounds is
+\(0.86^2(k+3)/(k+1/2)<1\).
+As \(H_N,\delta>0\), the tail in~\eqref{eq:series} lies between
+\[
+ 0.599\,H_N\,\frac{NX_N}{\tau}
+ \qquad\text{and}\qquad
+ 0.603\,D\,\frac{NX_N}{\delta}.
+\]
+Continuity and the derivative bound now give exactly one zero in
+\((0.176,0.178)\). By~\eqref{eq:hardy} this proves
+Theorem~\ref{thm:stability}, including stability at equality.
+Theorem~\ref{thm:comparison} gives a strict decrease even at
+\(s=\sigma\).\qed
+
+
+\section*{Scope of the arithmetic verification}
+
+The companion program \texttt{verify.py} uses integers and exact
+fractions. Its default run encloses the stationary parameters, checks
+the signed integral bounds in Section~\ref{sec:right}, and verifies
+the finite coefficient, derivative and endpoint estimates in
+Sections~\ref{sec:other} and~\ref{sec:critical}. A second partition
+with 32 height panels gives a check on the sensitivity of the comparison
+to the mesh. Both runs use the same enclosure routines.
+
+As a separate check of the signs and scale factors in~\eqref{eq:scale},
+the program compares the direct Taylor remainders with the integrated
+expression for \(F''(w)=w^j\), \(0\le j\le6\), at 14 rational
+parameter choices. These 98 identities test the calculation on
+polynomials. The identity for the fractional kernel follows from
+Section~\ref{sec:scale}. The geometric reductions, convergence and
+tail comparisons, the passage from right intervals to all orders,
+the isotopy and gluing arguments, and sharpness of the Hardy
+coefficient are analytic parts of the proof.
+
+\section*{Author contributions and use of AI}
+
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
+
+\begin{thebibliography}{9}
+\small
+
+\bibitem{crs}
+L.~Caffarelli, J.-M.~Roquejoffre and O.~Savin,
+\doi{10.1002/cpa.20331}{\emph{Nonlocal minimal surfaces}},
+Comm. Pure Appl. Math. \textbf{63} (2010), no.~9, 1111--1144.
+
+\bibitem{cv}
+L.~Caffarelli and E.~Valdinoci,
+\doi{10.1016/j.aim.2013.08.007}{\emph{Regularity properties of nonlocal minimal surfaces via limiting arguments}},
+Adv. Math. \textbf{248} (2013), 843--871.
+
+\bibitem{note}
+J.~D\'avila, M.~del Pino and J.~Wei,
+\emph{Nonlocal minimal Lawson cones}, \arxiv{1303.0593} (2013).
+
+\bibitem{dpw}
+J.~D\'avila, M.~del Pino and J.~Wei,
+\doi{10.4310/jdg/1525399218}{\emph{Nonlocal \(s\)-minimal surfaces and Lawson cones}},
+J. Differential Geom. \textbf{109} (2018), no.~1, 111--175.
+
+\bibitem{pw}
+M.~del Pino and J.~Wei,
+\emph{Minimality of the Simons cone and entire minimal graphs for the fractional perimeter},
+\arxiv{2612.00928} (2026).
+
+\bibitem{gqwz}
+C.~Gui, Z.~Qian, J.~Wei and M.~Zhao,
+\emph{Stability and exponent transitions for nonlocal Lawson cones},
+\arxiv{2612.03721} (2026).
+
+\bibitem{graphs}
+C.~Gui, Z.~Qian, J.~Wei and M.~Zhao,
+\emph{Nonlocal minimal graphs over \(\R^7\)},
+\arxiv{2612.30991} (2026).
+
+\bibitem{np}
+M.~Novaga and E.~Paolini,
+\emph{Fractional minimality of the Simons cone for \(s\) close to \(1\)},
+\arxiv{2611.32338} (2026).
+
+\bibitem{pal}
+G.~Palatucci,
+\emph{A singular Lawson cone minimizing the fractional perimeter in dimension seven},
+\arxiv{2611.33496} (2026).
+
+\end{thebibliography}
+\end{document}

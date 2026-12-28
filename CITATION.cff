@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "Please cite this work when using the manuscript or its verification program."
+type: dataset
+title: "Stable fractional Lawson cones that do not minimize perimeter"
+version: "v1.0.0"
+date-released: "2026-12-28"
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: qianpeng@student.unimelb.edu.au
+contact:
+  - family-names: Peng
+    given-names: Qian
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: qianpeng@student.unimelb.edu.au
+repository-code: "https://github.com/zxcipo753/fractional-lawson-cones-nonlocal-minimality"
+abstract: >-
+  In ambient dimensions seven and eight the stationary fractional Lawson cone
+  with a one-dimensional factor admits a compact perimeter decrease for every
+  order between zero and one. The decrease persists at the unique stability
+  threshold in dimension seven and throughout the strictly stable range.
+  The manuscript derives the comparison and a quantitative separation of
+  minimizers from cylinders over the excluded cones. The accompanying program
+  checks the finite inequalities by integer and rational arithmetic.
+keywords:
+  - fractional perimeter
+  - Lawson cones
+  - nonlocal minimal surfaces
+  - stability
+  - Hardy inequality

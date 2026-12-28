@@ -1,0 +1,41 @@
+{
+  "title": "Stable fractional Lawson cones that do not minimize perimeter",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-28",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "type": "ContactPerson"
+    }
+  ],
+  "description": "<p>For every order s between zero and one, the stationary Lawson cones of types (6,1) in dimension seven and (7,1) in dimension eight admit a compact decrease of the fractional perimeter. The seven-dimensional example disproves the conjecture that all seven-dimensional Lawson cones minimize perimeter for sufficiently small positive orders.</p><p>The comparison empties the vertical intervals over a disk and tapers the displacement outside it. Integrating over the common scale of two radii isolates a strictly negative contribution from the interaction between the two sheets. Smooth compact deformations away from the vertex preserve a strict decrease.</p><p>The axial cone is strictly stable for every order in dimension eight. In dimension seven its unique stability threshold lies between 0.176 and 0.178. The perimeter decrease persists at this threshold. A quantitative volume estimate excludes cylinders over the nonminimizing axial cones as tangent cones or blow-downs of minimizers.</p>",
+  "notes": "Correspondence to Qian Peng at qianpeng@student.unimelb.edu.au.",
+  "keywords": [
+    "fractional perimeter",
+    "Lawson cones",
+    "nonlocal minimal surfaces",
+    "stability",
+    "Hardy inequality"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/fractional-lawson-cones-nonlocal-minimality",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
